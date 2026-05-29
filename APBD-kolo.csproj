@@ -4,7 +4,7 @@
         <TargetFramework>net10.0</TargetFramework>
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
-        <RootNamespace>PJATK_APBD_Cw4_s32103</RootNamespace>
+        <RootNamespace>APBD-kolo</RootNamespace>
     </PropertyGroup>
 
     <ItemGroup>

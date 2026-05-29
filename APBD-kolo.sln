@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PJATK-APBD-Cw4-s32103", "PJATK-APBD-Cw4-s32103.csproj", "{1041DAA0-21D1-495F-9677-836E2FA94FFA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APBD-kolo", "APBD-kolo.csproj", "{1041DAA0-21D1-495F-9677-836E2FA94FFA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
